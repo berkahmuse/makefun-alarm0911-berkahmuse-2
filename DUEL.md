@@ -8,7 +8,7 @@ lands on first read. Blind rounds: no live field to duel, so stock archetypes.
 
 | # | Candidate | Chars | Score |
 |---|-----------|-------|-------|
-| 1 | Good morning. Your pillow has filed a restraining order, effective immediately. | 81 | 24/25 |
+| 1 | Good morning. Your pillow has filed a restraining order, effective immediately. | 79 | 24/25 |
 | 2 | Wake up. The bed is lying to you again, and frankly it is embarrassing for both of us. | 88 | 22/25 |
 | 3 | It's 5 A.M. Your blanket and I have agreed you are the problem. | 63 | 21/25 |
 | 4 | Good morning. I rang, the pillow objected, and the pillow has been overruled. | 78 | 21/25 |

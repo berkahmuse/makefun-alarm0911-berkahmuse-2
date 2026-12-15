@@ -8,7 +8,7 @@ the text an alarm clock sends at 5 A.M. — the pillow takes legal action.
 
 > Good morning. Your pillow has filed a restraining order, effective immediately.
 
-**81 characters**, one line ending with a period, inside the 1-140 gate.
+**79 characters**, one line ending with a period, inside the 1-140 gate.
 
 ## Run
 
